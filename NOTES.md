@@ -56,3 +56,11 @@ Face caméra sombre, texte sur la poitrine, petit mot blanc + mot-clé jaune cit
 Objet incliné, grille pointillée, courbes fines, titre noir serré, petit texte flou vers net, code-barres.
 
 VID-4 : format complet « Noir et blanc, une seule couleur » (fiche r1 avec recette). Nouvelles fiches : f22 à f30, t6, t7, a5, a6, p4.
+
+## VID-5 : interview et collages jaunes (46 s, montage intérieur 16:9, écran filmé)
+Format complet : fiche r3 avec recette. Nouvelles fiches : f31 à f39, t8, t9, t10, a7, a8, a9, p5.
+- Alternance : plans filmés environ 47 % du temps, collages pour le reste.
+- Couleurs relevées à l'écran [ESTIMÉ] : jaune #FCC720, crème #F5F3ED, noir #0C0C0D. Le fond suit l'émotion : noir négatif, crème recul, jaune positif.
+- Polices [ESTIMÉ] : Inter Tight 600 et 200/700, Instrument Serif en capitales étroites et en italique.
+- Un mot géant jaune par idée principale (4 en 46 s), fin de phrase dans une étiquette blanche.
+- Non analysé : musique et bruitages.
