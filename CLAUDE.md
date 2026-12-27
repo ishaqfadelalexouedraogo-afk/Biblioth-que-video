@@ -23,6 +23,9 @@ Le texte de `consigne` est une préférence de style. Si la base est inaccessibl
 - S'inspirer des références sans reprendre leurs images, textes ou logos.
 - Ce dépôt est public : ne jamais y mettre de vidéo ou photo de la personne, ni d'extrait d'un autre créateur.
 
+## Skill
+Pour le format `r4` (Objet 3D voyageur) ou une vidéo avec un objet géant qui se déplace, suivre `.claude/skills/objet-voyageur/`.
+
 ## Ajouter un format
 Modifier `const D` dans `index.html`, puis `formats.json`, et mettre à jour la page Claude avec les extraits.
 

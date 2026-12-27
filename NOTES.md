@@ -64,3 +64,9 @@ Format complet : fiche r3 avec recette. Nouvelles fiches : f31 à f39, t8, t9, t
 - Polices [ESTIMÉ] : Inter Tight 600 et 200/700, Instrument Serif en capitales étroites et en italique.
 - Un mot géant jaune par idée principale (4 en 46 s), fin de phrase dans une étiquette blanche.
 - Non analysé : musique et bruitages.
+
+## Vidéo 6 : objet 3D voyageur (cerveau, 9,9 s, 720 x 1280, 60 images/s)
+- Une seule image 3D détourée, toujours sous le même angle. Elle pivote à plat, grandit et glisse : pas de vraie rotation 3D.
+- Aucune coupe, une seule couleur vive, textes calés sur la voix, déplacements de 0,35 à 0,55 s sans rebond.
+- Fond blanc à gris #E8E8E8, ruban gris courbe, grille pâle, zigzags au bord dans la première scène.
+- Méthode et modèle : skill `objet-voyageur`.

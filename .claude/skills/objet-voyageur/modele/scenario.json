@@ -1,0 +1,5 @@
+{"duree":9.6,"accent":"#d8232a","compte":"","objet":"objet.png",
+"titre":{"petit":"on peut","avant":"v","apres":"ir","phrase":[["de",0.8],["deux",1.0]],"cle":["façons",1.4]},
+"etapes":[
+{"cote":"droite","entree":2.1,"debut":3.2,"liste":[["Vite",3.5],["Sans réfléchir",4.1],["En surface",4.8]]},
+{"cote":"gauche","debut":5.7,"liste":[["Lentement",6.4],["Avec attention",7.2],["En détail",8.1]]}]}
