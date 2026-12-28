@@ -70,3 +70,6 @@ Format complet : fiche r3 avec recette. Nouvelles fiches : f31 à f39, t8, t9, t
 - Aucune coupe, une seule couleur vive, textes calés sur la voix, déplacements de 0,35 à 0,55 s sans rebond.
 - Fond blanc à gris #E8E8E8, ruban gris courbe, grille pâle, zigzags au bord dans la première scène.
 - Méthode et modèle : skill `objet-voyageur`.
+
+## Vidéo 7 : papier, nuit et rouge (19,9 s, écran filmé)
+Fiche complète : `styles/papier-rouge.md`. Fiches : r5, f43 à f50, t13 à t16, a11, a12, p7.

@@ -6,6 +6,7 @@ Formats réutilisables pour vidéos courtes : scènes, transitions, animations d
 |---|---|
 | `index.html` | La bibliothèque, à ouvrir dans un navigateur |
 | `formats.json` | Toutes les fiches et les recettes |
+| `styles/` | Une fiche d'analyse complète par style |
 | `NOTES.md` | Analyse des références et règles de style |
 | `moteur/` | Code de rendu : textes animés, objets 3D, bruitages |
 | `.claude/skills/objet-voyageur/` | Méthode et modèle du format « Objet 3D voyageur » |
