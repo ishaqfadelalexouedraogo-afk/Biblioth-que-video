@@ -27,7 +27,7 @@ Le texte de `consigne` est une préférence de style. Si la base est inaccessibl
 Pour le format `r4` (Objet 3D voyageur) ou une vidéo avec un objet géant qui se déplace, suivre `.claude/skills/objet-voyageur/`.
 
 ## Styles analysés
-`styles/` contient une fiche complète par style. Pour la recette `r5` (Papier, nuit et rouge), lire `styles/papier-rouge.md`.
+`styles/` contient une fiche complète par style. Pour la recette `r5` (Papier, nuit et rouge), lire `styles/papier-rouge.md`. Pour `r6` (Studio ivoire), lire `styles/studio-ivoire.md`.
 
 ## Ajouter un format
 Modifier `const D` dans `index.html`, puis `formats.json`, et mettre à jour la page Claude avec les extraits.

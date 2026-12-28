@@ -1,5 +1,212 @@
 [
 {
+"id": "r6",
+"type": "Format complet",
+"nom": "Studio ivoire",
+"source": "Vidéo 8, en entier",
+"usage": "Conseil, marketing, explication sans visage",
+"composition": "Fond ivoire toujours identique, un objet réaliste en noir et blanc par idée, mot géant gris et mot clé noir.",
+"animation": "13 plans en 33 s. Flou, coupe, net entre les idées, et deux grands mouvements aux tournants.",
+"recette": "Reproduis le format « Studio ivoire » (vidéo 8 de ma bibliothèque) avec [TEXTE] et ma voix. Lis d'abord styles/studio-ivoire.md dans mon dépôt GitHub biblioth-que-video.\nSUJET : [SUJET]. COULEUR : [COULEUR], visible une seule fois, dans l'éclat de lumière de la fin. Tout le reste est en noir et blanc.\nDÉCOR FIXE : fond ivoire #FDFBF5, bords assombris, grille très pâle au centre, feuilles noires qui se balancent en haut à gauche et floues en bas à droite. Mon nom ou mon logo en haut, toujours à la même place.\nOBJETS : une métaphore réaliste par idée, en noir et blanc, avec son ombre sur le fond. Images Higgsfield, GPT Image 2.6 Sunburst, high, 2k, fond transparent.\nTEXTE : Montserrat, Medium et Bold. Mot géant en gris dégradé, mot utile en noir, petits mots de liaison. L'objet peut passer devant le mot géant.\nSCÈNES : accroche avec mot géant, texte dans un objet, silhouette, trois exemples d'un mot, pause presque vide, liste d'étiquettes, statue antique moderne, mot barré, objet qui bascule, signature sur noir. Garder seulement celles qui servent mon texte.\nPASSAGES : flou, coupe, net en 0,25 s. Un seul balayage vertical et un seul zoom traversant, aux tournants du texte.\nRYTHME : 1,1 à 3 s par scène, plus long pour la liste. Zoom continu très léger. Au moins un tiers de l'image reste vide.\nMÉTHODE : montre-moi d'abord le découpage, le coût en crédits et trois images fixes, puis attends ma validation."
+},
+{
+"id": "f51",
+"type": "Scène",
+"nom": "Objet devant le mot géant",
+"source": "Vidéo 8, 0,2 à 1,7 s",
+"usage": "Accroche",
+"composition": "Mot géant gris au tiers haut, petits mots aux deux coins, objet brillant qui passe devant les dernières lettres.",
+"animation": "L'objet entre par le coin en 0,5 s, le mot géant apparaît quand il est prononcé, puis léger zoom arrière.",
+"prompt": "Shiny chrome toy rocket flying diagonally upward, small stylized flame, three-quarter view. Black and white photorealistic 3D studio render, soft light from the upper left, soft shadow, high contrast, isolated object, transparent background, no text, no logo, no brand."
+},
+{
+"id": "f52",
+"type": "Scène",
+"nom": "Texte dans la loupe",
+"source": "Vidéo 8, 2,2 à 3,8 s",
+"usage": "Insister sur une phrase, définir une idée",
+"composition": "Grande loupe au centre, manche coupé par le bord. La phrase est à l'intérieur du verre, sur trois tailles.",
+"animation": "La loupe arrive de la droite et se pose sur le texte. Zoom avant de 6 %.",
+"prompt": "Large magnifying glass with a thin black rim and dark handle, clear empty glass, front view. Black and white photorealistic 3D studio render, soft light from the upper left, soft shadow, high contrast, isolated object, transparent background, no text, no logo, no brand."
+},
+{
+"id": "f53",
+"type": "Scène",
+"nom": "Silhouette sans visage",
+"source": "Vidéo 8, 4,0 à 6,8 s",
+"usage": "Parler de « tout le monde », poser une situation",
+"composition": "Très grande silhouette noire coupée à gauche, feuille blanche dans la main, ombre portée. Texte à droite, en quatre lignes.",
+"animation": "Flou vers net en 0,2 s, puis la phrase se construit mot par mot.",
+"prompt": "Stylized faceless man in a black suit and hat seen from the side, reading a large blank white sheet, graphic minimal shapes, strong shadow. Black and white photorealistic 3D studio render, soft light from the upper left, soft shadow, high contrast, isolated object, transparent background, no text, no logo, no brand."
+},
+{
+"id": "f54",
+"type": "Scène",
+"nom": "Mot seul et objet coupé",
+"source": "Vidéo 8, 6,9 à 7,8 s",
+"usage": "Énumérer, donner un exemple",
+"composition": "Un seul mot au centre. Grand objet coupé par le bas de l'image, le même objet flou dans le coin opposé.",
+"animation": "Le mot arrive d'abord, l'objet 0,15 s après. Il pivote lentement.",
+"prompt": "Blank dark grey payment card with a chip and fine diagonal lines, no numbers, tilted, high angle view. Black and white photorealistic 3D studio render, soft light from the upper left, soft shadow, high contrast, isolated object, transparent background, no text, no logo, no brand."
+},
+{
+"id": "f55",
+"type": "Scène",
+"nom": "Main entourée d'icônes",
+"source": "Vidéo 8, 8,0 à 9,1 s",
+"usage": "Montrer l'abondance, trop d'outils",
+"composition": "Main qui monte du bas, une vingtaine de petites icônes en relief tournent autour. Un mot au-dessus.",
+"animation": "Flou vers net en montant, puis les icônes dérivent.",
+"prompt": "Open hand reaching up from below, surrounded by floating rounded square tiles with simple generic symbols, chat bubble, play arrow, globe. Black and white photorealistic 3D studio render, soft light from the upper left, soft shadow, high contrast, isolated object, transparent background, no text, no logo, no brand."
+},
+{
+"id": "f56",
+"type": "Scène",
+"nom": "Monde miniature dans un objet",
+"source": "Vidéo 8, 9,3 à 10,7 s",
+"usage": "Montrer une équipe, un système, des coulisses",
+"composition": "Objet creux coupé à droite. À l'intérieur, de petites pièces avec des personnages. Un détail flou au premier plan.",
+"animation": "Presque fixe, le mot arrive en fondu au-dessus.",
+"prompt": "Giant hollow curved ring divided into tiny office rooms with miniature business people working inside, small lamps, cutaway view. Black and white photorealistic 3D studio render, soft light from the upper left, soft shadow, high contrast, isolated object, transparent background, no text, no logo, no brand."
+},
+{
+"id": "f57",
+"type": "Scène",
+"nom": "Titre et étiquettes",
+"source": "Vidéo 8, 12,5 à 19,5 s",
+"usage": "Lister trois points, poser des questions",
+"composition": "Titre noir au tiers haut, petite ligne grise, puis trois étiquettes foncées à texte blanc. Le bas reste vide.",
+"animation": "Chaque étiquette s'ouvre comme un trait qui s'épaissit, en 0,2 s, sur la voix."
+},
+{
+"id": "f58",
+"type": "Scène",
+"nom": "Statue antique moderne",
+"source": "Vidéo 8, 19,9 à 21,7 s",
+"usage": "Réflexion, doute, touche d'humour",
+"composition": "Statue de marbre pensive devant un objet d'aujourd'hui, à gauche. Texte à droite du visage, large courbe grise derrière.",
+"animation": "Monte du bas, étirée par le flou, puis continue très lentement.",
+"prompt": "Ancient Greek marble statue of a bearded philosopher in a toga, thinking with a hand near the mouth, typing on a modern laptop at a desk. Black and white photorealistic 3D studio render, soft light from the upper left, soft shadow, high contrast, isolated object, transparent background, no text, no logo, no brand."
+},
+{
+"id": "f59",
+"type": "Scène",
+"nom": "Mot barré",
+"source": "Vidéo 8, 21,9 à 23,8 s",
+"usage": "Casser une idée reçue, dire non",
+"composition": "Mot géant gris, petite ligne, puis mot noir barré d'un trait épais. Deux objets sombres dessous.",
+"animation": "Le trait part de gauche et traverse le mot en 0,3 s.",
+"prompt": "Two glossy black rounded square tiles with blank faces, overlapping, slightly tilted, floating. Black and white photorealistic 3D studio render, soft light from the upper left, soft shadow, high contrast, isolated object, transparent background, no text, no logo, no brand."
+},
+{
+"id": "f60",
+"type": "Scène",
+"nom": "Deux mains, un puzzle",
+"source": "Vidéo 8, 24,1 à 25,3 s",
+"usage": "Assembler, collaborer, construire",
+"composition": "Une main de chaque côté, pièces grises au milieu, texte au-dessus.",
+"animation": "Flou vers net, puis zoom avant très léger.",
+"prompt": "Two hands, one from each side, joining large plain grey puzzle pieces, minimal composition. Black and white photorealistic 3D studio render, soft light from the upper left, soft shadow, high contrast, isolated object, transparent background, no text, no logo, no brand."
+},
+{
+"id": "f61",
+"type": "Scène",
+"nom": "Objet qui bascule",
+"source": "Vidéo 8, 25,9 à 29,4 s",
+"usage": "Conclure, comparer deux forces, effet de levier",
+"composition": "Grosse boule noire et petite bille sur une planche posée sur un cône. Conclusion en trois lignes au-dessus.",
+"animation": "La planche s'incline de 7 à 17 degrés pendant que la phrase se termine.",
+"prompt": "Minimal seesaw, huge glossy black sphere on one end and tiny chrome ball on the other, black cone as pivot, front view. Black and white photorealistic 3D studio render, soft light from the upper left, soft shadow, high contrast, isolated object, transparent background, no text, no logo, no brand."
+},
+{
+"id": "f62",
+"type": "Scène",
+"nom": "Signature sur noir",
+"source": "Vidéo 8, 30 à 32,5 s",
+"usage": "Fin de vidéo, nom et contact",
+"composition": "Fond presque noir, nom blanc au centre, slogan dessous, adresse tout en bas.",
+"animation": "Le nom se dessine morceau par morceau en 0,8 s, puis tout reste fixe."
+},
+{
+"id": "t17",
+"type": "Transition",
+"nom": "Flou, coupe, net",
+"source": "Vidéo 8, vers 1,7 s, 3,9 s, 6,8 s, 7,9 s, 9,2 s, 21,8 s et 24 s",
+"usage": "Passer à l'idée suivante, simple et discret",
+"composition": "L'objet et le texte deviennent flous, le décor reste net. La coupe est cachée dans le flou.",
+"animation": "0,1 s de flou, coupe, puis 0,15 s pour redevenir net."
+},
+{
+"id": "t18",
+"type": "Transition",
+"nom": "Balayage vertical courbé",
+"source": "Vidéo 8, 19,5 à 20,2 s",
+"usage": "Quitter une liste, changer de partie",
+"composition": "Le texte part vers le haut en se courbant, la scène suivante monte du bas.",
+"animation": "0,7 s, très flou au milieu, arrivée douce."
+},
+{
+"id": "t19",
+"type": "Transition",
+"nom": "Zoom qui tourne et traverse",
+"source": "Vidéo 8, 25,2 à 25,9 s",
+"usage": "Arriver à la conclusion",
+"composition": "La caméra fonce dans l'objet en tournant. La scène suivante apparaît au fond, petite et penchée.",
+"animation": "0,6 s. L'objet suivant se redresse en arrivant."
+},
+{
+"id": "t20",
+"type": "Transition",
+"nom": "Éclat de lumière coloré",
+"source": "Vidéo 8, 29,4 à 30,1 s",
+"usage": "Passer à la signature",
+"composition": "La lumière colorée envahit les bords, tout devient blanc, puis noir.",
+"animation": "0,2 s de montée, une image blanche, puis 0,3 s de lueur sur le noir."
+},
+{
+"id": "a13",
+"type": "Animation de texte",
+"nom": "Gris géant, noir utile",
+"source": "Vidéo 8, 21,9 à 23,1 s",
+"usage": "Hiérarchiser une phrase courte",
+"composition": "Le sujet en géant gris dégradé, le mot important en noir gras, les liaisons en petit.",
+"animation": "Chaque mot passe du très pâle au plein en 0,3 s, sur la voix."
+},
+{
+"id": "a14",
+"type": "Animation de texte",
+"nom": "Écriture depuis le centre",
+"source": "Vidéo 8, 10,8 à 12,3 s",
+"usage": "Pause, suspense avant une révélation",
+"composition": "Une seule petite phrase au milieu du vide.",
+"animation": "La ligne s'écrit et s'élargit en restant centrée, en 0,7 s."
+},
+{
+"id": "p8",
+"type": "Image et police",
+"nom": "Montserrat, deux graisses",
+"source": "Vidéo 8, toutes les scènes",
+"usage": "Texte net, moderne et rassurant",
+"composition": "Une seule famille, en Medium et en Bold, lettres un peu resserrées. Police gratuite."
+},
+{
+"id": "i4",
+"type": "Image et police",
+"nom": "Décor ivoire et feuilles",
+"source": "Vidéo 8, toutes les scènes",
+"usage": "Donner la même identité à toutes les scènes",
+"composition": "Fond ivoire, bords assombris, grille très pâle au centre, feuilles noires nettes en haut et floues en bas.",
+"prompt": "Empty warm ivory studio background, soft dark vignette on the edges, very faint thin grid in the center, matte black paper leaves in the top left corner, blurred leaves in the bottom right corner, vertical 9:16, no text, no logo."
+},
+{
+"id": "i5",
+"type": "Image et police",
+"nom": "Planche des images",
+"source": "Vidéo 8, 12 images",
+"usage": "Retrouver toutes les images d'un coup d'œil",
+"composition": "Les 12 images de référence du style, pour s'inspirer des objets, des ombres et des cadrages."
+},
+{
 "id": "r5",
 "type": "Format complet",
 "nom": "Papier, nuit et rouge",

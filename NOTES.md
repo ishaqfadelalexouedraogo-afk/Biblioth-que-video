@@ -73,3 +73,6 @@ Format complet : fiche r3 avec recette. Nouvelles fiches : f31 à f39, t8, t9, t
 
 ## Vidéo 7 : papier, nuit et rouge (19,9 s, écran filmé)
 Fiche complète : `styles/papier-rouge.md`. Fiches : r5, f43 à f50, t13 à t16, a11, a12, p7.
+
+## Vidéo 8 : studio ivoire (33,5 s)
+Fiche complète : `styles/studio-ivoire.md`. Fiches : r6, f51 à f62, t17 à t20, a13, a14, p8, i4, i5.
